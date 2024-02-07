@@ -1,7 +1,13 @@
 # **DHAVAL PRAJAPATI**
-**Mail Address: <dhavalprajapati4599@gmail.com>**
 
-**LinkedIn ![LinkedIn Logo](https://content.linkedin.com/content/dam/me/brand/en-us/brand-home/logos/In-Blue-Logo.png.original.png): [Dhaval Prajapati LinkedIn Profile](https://www.linkedin.com/in/dhavalprajapati195/)**
+[![Dhaval's GitHub stats](https://github-readme-stats.vercel.app/api?username=imstrange195&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentages&show_icons=true&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
+
+**![Gmail logo](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=whit) : <dhavalprajapati4599@gmail.com>**
+
+**GitHub ![GitHub logo](https://i.stack.imgur.com/tskMh.png) : [Dhaval@GitHub](https://github.com/imstrange195)**
+
+**LinkedIn ![LinkedIn Logo](https://i.stack.imgur.com/gVE0j.png) : [Dhaval Prajapati LinkedIn Profile](https://www.linkedin.com/in/dhavalprajapati195/)**
+
 
 ***
 # Professional Summary
